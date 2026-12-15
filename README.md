@@ -15,5 +15,5 @@
 
 [𝐑𝖾𐓣𝗍𝗋𝗒](https://rentry.co/primetimehansen) [𝐀𝗍α](https://alwayssunnyinphilly.atabook.org/) [matching rentry <3](https://rentry.co/sludgebuds)
 <p align="center">
-No1 Chris Hansen(ONLY FROM PRIMETIME) kinnie and cosplayer !
+No1 Chris Hansen(ONLY FROM PRIMETIME) kinnie and pony cosplayer(nonimate me pls..) !
 </p>
